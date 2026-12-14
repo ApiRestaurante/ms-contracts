@@ -26,6 +26,9 @@ export const MS_USUARIOS = {
       OBTENER: { cmd: 'obtener_profile' },
       ACTUALIZAR: { cmd: 'actualizar_profile' },
       ELIMINAR: { cmd: 'eliminar_profile' }
+    }, 
+    Seed: {
+      LOAD: { cmd: 'cargar_data_ms-usuarios' },
     }
   },
 } as const;

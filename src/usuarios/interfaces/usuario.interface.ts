@@ -7,4 +7,5 @@ export interface IUsuario {
   password: string | undefined;
   profile?: IProfile;
   cliente?: ICliente
+  nif?: string
 }
